@@ -9,7 +9,7 @@ const products = [
         id:1,
         title: "Le saut Incroyable",
         image: Acomat,
-        description : "Non sans preiple mais vaut le détours !"
+        description : "Non sans peine mais le periple vaut le détours !"
     },
     {
         id:2,
@@ -21,7 +21,7 @@ const products = [
         id:3,
         title:"Le Soleil Bleu",
         image:RaisinClaire,
-        description: "Un gout de paradis"
+        description: "Un goût de paradis"
     },
 
 ];

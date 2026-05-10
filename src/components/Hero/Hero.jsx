@@ -1,6 +1,6 @@
 import React from 'react'
 import {Typography, Box, Stack, Button, Container, containerClasses} from '@mui/material';
-import Acomat from '../../assets/images/acomat.jpg'
+import Soufriere from '../../assets/images/soufriere.jpg'
 
 const Hero = () => {
     return (
@@ -36,7 +36,7 @@ const Hero = () => {
                 padding: 2,
                 textAlign:'center',
             }}>
-                <img src={Acomat} alt="acomat"
+                <img src={Soufriere} alt="soufriere"
                 style={{witdh:'100%'}}
                 />
 
